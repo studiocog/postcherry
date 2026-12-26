@@ -125,7 +125,7 @@ export class EmailService {
                       You can change your notification preferences in your <a href="${process.env.FRONTEND_URL}/settings" style="color: #D21F3C;">account settings.</a>
                      </div>
                     <div style="font-size: 12px; color: #6b7280; margin-top: 0.75rem;">
-                      Khamarx LLC, 1209 Mountain Road Place NE, Albuquerque, NM 87110, USA
+                      KHAMAR X LLC, 1209 Mountain Road Place NE, Albuquerque, NM 87110, USA
                     </div>
                     <div style="font-size: 12px; margin-top: 0.25rem;">
                       <a href="${websiteUrl}/privacy/" style="color: #D21F3C;">Privacy Policy</a>
